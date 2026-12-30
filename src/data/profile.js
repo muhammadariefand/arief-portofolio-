@@ -10,7 +10,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/muhammad-arief-andriansyah-919498326',
   cv: '/documents/cv-arief.pdf',
   summary:
-    'I am a fifth-semester Software Engineering Technology student at Universitas Gadjah Mada, interested in frontend development and mobile application engineering. I have contributed to collaborative projects involving responsive web interfaces, role-based dashboards, REST API integration, and mobile applications. I enjoy turning product requirements into clear, usable interfaces while continuously improving my engineering practices.',
+    'I have contributed to collaborative projects involving responsive web interfaces, role-based dashboards, REST API integration, and mobile applications. I enjoy turning product requirements into clear, usable interfaces while continuously improving my engineering practices.',
 };
 
 export const skillGroups = [

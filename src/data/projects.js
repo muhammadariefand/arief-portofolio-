@@ -23,7 +23,6 @@ export const projects = [
     ],
     github: 'https://github.com/muhammadariefand/broilink-fe',
     demo: '',
-    notes: 'Screenshots are captured from the local development environment. Add a public demo link when the application is deployed and safe to share.',
   },
   {
     slug: 'si-pota',
@@ -46,7 +45,6 @@ export const projects = [
     ],
     github: 'https://github.com/PMLD-RSA',
     demo: '',
-    notes: 'The technology stack is intentionally not listed until the exact mobile framework and tooling used in your contribution are confirmed.',
   },
   {
     slug: 'bisnis-cerdas',
@@ -67,7 +65,6 @@ export const projects = [
     images: [],
     github: 'https://github.com/BAGUSAN-YANG-INI-2/bisnis-cerdas',
     demo: '',
-    notes: 'Add screenshots and confirm your individual implementation responsibilities before presenting this as a detailed technical case study.',
   },
   {
     slug: 'lazuardy',
@@ -88,7 +85,6 @@ export const projects = [
     images: [],
     github: 'https://github.com/muhammadariefand/lazuardyFrontend',
     demo: '',
-    notes: 'Add screenshots of the app and confirm the specific features you personally implemented.',
   },
   {
     slug: 'patjol',
@@ -108,6 +104,5 @@ export const projects = [
     images: [],
     github: 'https://github.com/muhammadariefand/aplikasi-patjol',
     demo: '',
-    notes: 'Confirm your individual role, implementation details, competition name, organizer, year, and result before expanding this entry.',
   },
 ];
